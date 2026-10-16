@@ -1,4 +1,4 @@
-# Prova prática Android — Biblioteca (Java)
+# Prova prática Transações — Biblioteca (Java)
 
 Olá! Este é um programa **inacabado**. A ideia da prova é pegar um projeto que já existe, 
 entender como ele está organizado e terminá-lo mantendo a coerência.
@@ -22,7 +22,7 @@ Para rodar os testes:
 ./gradlew test
 ```
 
-> Existe uma versão equivalente desta prova em **Kotlin**, com exatamente as
+> Existe uma versão equivalente desta prova em **C++**, com exatamente as
 > mesmas quatro tarefas. Escolha a que você preferir, as duas valem igual.
 
 ## O que o programa já faz
