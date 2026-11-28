@@ -1,7 +1,10 @@
 .gradle/
 build/
+bin/
 .idea/
 *.iml
 .DS_Store
 .kotlin/
 local.properties
+data/loans.csv
+data/loans-*.tmp

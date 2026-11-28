@@ -5,8 +5,11 @@ import java.time.LocalDate;
 /**
  * Um empréstimo.
  *
- * <p>Vem com o mínimo: quem pegou, o que pegou e quando. Se precisar de mais
- * informação para resolver as tarefas, sinta-se livre para mudar este tipo.
+ * <p>Guarda quem pegou o livro, quando pegou e, se já houve devolução,
+ * a data em que ela aconteceu.
  */
-public record Loan(int bookId, int memberId, LocalDate borrowedAt) {
+public record Loan(int bookId, int memberId, LocalDate borrowedAt, LocalDate returnedAt) {
+    public Loan(int bookId, int memberId, LocalDate borrowedAt) {
+        this(bookId, memberId, borrowedAt, null);
+    }
 }
