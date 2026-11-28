@@ -2,6 +2,7 @@ package biblioteca.cli;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Locale;
 import java.util.Optional;
 
 /**
@@ -12,7 +13,9 @@ import java.util.Optional;
 public record Command(String name, List<String> arguments) {
 
     public Optional<String> argument(int index) {
-        return index < arguments.size() ? Optional.of(arguments.get(index)) : Optional.empty();
+        return index >= 0 && index < arguments.size()
+                ? Optional.of(arguments.get(index))
+                : Optional.empty();
     }
 
     /** Devolve vazio quando a linha está em branco. */
@@ -25,7 +28,7 @@ public record Command(String name, List<String> arguments) {
             return Optional.empty();
         }
         return Optional.of(new Command(
-                parts.get(0).toLowerCase(),
+                parts.get(0).toLowerCase(Locale.ROOT),
                 parts.subList(1, parts.size())));
     }
 }

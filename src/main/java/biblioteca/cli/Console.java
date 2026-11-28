@@ -16,9 +16,13 @@ public final class Console {
     private Console() {
     }
 
+    public static void prompt() {
+        System.out.print("\nbiblioteca > ");
+    }
+
     public static void title(String text) {
         System.out.println();
-        System.out.println(text.toUpperCase());
+        System.out.println(text);
         System.out.println("-".repeat(text.length()));
     }
 
